@@ -1,0 +1,703 @@
+/* ==========================================
+   DOS HEBRITAS
+   STYLE.CSS - VERSIÓN 1.2
+   ========================================== */
+
+/* ---------- Google Fonts ---------- */
+/* Agregar luego en index.html:
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+*/
+
+/* ---------- Variables ---------- */
+
+:root{
+
+    --fondo:#FAF7F2;
+    --blanco:#FFFFFF;
+    --arena:#F2ECE5;
+    --terracota:#BE8C7B;
+    --terracota-hover:#AA7665;
+    --salvia:#AAB7A0;
+
+    --texto:#584941;
+    --texto-claro:#7B6D66;
+
+    --sombra:0 10px 30px rgba(0,0,0,.08);
+
+    --radio:22px;
+
+    --titulo:'Quicksand', sans-serif;
+    
+    --texto-font:'Nunito', sans-serif;
+
+}
+
+
+/* ---------- Reset ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* ---------- Body ---------- */
+
+body{
+
+    background:var(--fondo);
+
+    color:var(--texto);
+
+    font-family:var(--texto-font);
+
+    line-height:1.8;
+
+    font-size:17px;
+
+}
+
+
+/* ---------- Contenedor ---------- */
+
+section{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    padding:90px 30px;
+
+}
+
+
+/* ---------- Header ---------- */
+
+header{
+
+    position:sticky;
+
+    top:0;
+
+    z-index:999;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 7%;
+
+    background:rgba(250,247,242,.92);
+
+    backdrop-filter:blur(14px);
+
+    border-bottom:1px solid rgba(0,0,0,.05);
+
+}
+
+
+/* ---------- Logo ---------- */
+
+.logo img{
+
+    width:165px;
+
+    transition:.35s;
+
+}
+
+.logo img:hover{
+
+    transform:scale(1.03);
+
+}
+
+
+/* ---------- Menú ---------- */
+
+nav{
+
+    display:flex;
+
+    gap:35px;
+
+}
+
+nav a{
+
+    text-decoration:none;
+
+    color:var(--texto);
+
+    font-weight:700;
+
+    font-size:15px;
+
+    letter-spacing:.4px;
+
+    position:relative;
+
+    transition:.30s;
+
+}
+
+nav a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--terracota);
+
+    transition:.30s;
+
+}
+
+nav a:hover{
+
+    color:var(--terracota);
+
+}
+
+nav a:hover::after{
+
+    width:100%;
+
+}
+
+
+/* ---------- HERO ---------- */
+
+.hero{
+
+    display:grid;
+
+    grid-template-columns:1.1fr 1fr;
+
+    align-items:center;
+
+    gap:70px;
+
+    min-height:85vh;
+
+}
+
+
+/* ---------- Texto Hero ---------- */
+
+.texto h1{
+
+    font-family:var(--titulo);
+
+    font-size:68px;
+
+    line-height:1;
+
+    color:var(--texto);
+
+    margin-bottom:30px;
+
+}
+
+.texto p{
+
+    max-width:520px;
+
+    color:var(--texto-claro);
+
+    font-size:20px;
+
+    margin-bottom:45px;
+
+}
+/* ---------- Botón principal ---------- */
+
+.boton{
+
+    display:inline-block;
+
+    background:var(--terracota);
+
+    color:var(--blanco);
+
+    text-decoration:none;
+
+    padding:16px 34px;
+
+    border-radius:40px;
+
+    font-weight:700;
+
+    font-size:16px;
+
+    box-shadow:var(--sombra);
+
+    transition:.30s;
+
+}
+
+.boton:hover{
+
+    background:var(--terracota-hover);
+
+    transform:translateY(-3px);
+
+}
+
+
+/* ---------- Imagen Hero ---------- */
+
+.imagen{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.imagen img{
+
+    width:100%;
+
+    max-width:750px;
+
+    border-radius:30px;
+
+    box-shadow:var(--sombra);
+
+    transition:.40s;
+
+}
+
+.imagen img:hover{
+
+    transform:scale(1.02);
+
+}
+
+
+/* ---------- Títulos ---------- */
+
+h2{
+
+    font-family:var(--titulo);
+
+    font-size:52px;
+
+    text-align:center;
+
+    margin-bottom:28px;
+
+    color:var(--texto);
+
+}
+
+
+/* ---------- Nuestra historia ---------- */
+
+#nosotros{
+
+    text-align:center;
+
+}
+
+#nosotros p{
+
+    max-width:760px;
+
+    margin:18px auto;
+
+    color:var(--texto-claro);
+
+    font-size:18px;
+
+}
+
+
+/* ---------- Productos ---------- */
+
+.productos{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+    gap:30px;
+
+    margin-top:50px;
+
+}
+
+
+/* ---------- Tarjetas ---------- */
+
+.productos div{
+
+    background:var(--blanco);
+
+    padding:35px 28px;
+
+    border-radius:var(--radio);
+
+    box-shadow:var(--sombra);
+
+    transition:.35s;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+}
+
+.productos div:hover{
+
+    transform:translateY(-8px);
+
+}
+
+
+.productos h3{
+
+    font-family:var(--titulo);
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+    color:var(--texto);
+
+}
+
+
+.productos p{
+
+    color:var(--texto-claro);
+
+    font-size:16px;
+
+    line-height:1.8;
+
+}
+
+
+/* ---------- Footer ---------- */
+
+footer{
+
+    margin-top:90px;
+
+    background:var(--arena);
+
+    text-align:center;
+
+    padding:70px 30px;
+
+}
+
+
+footer h3{
+
+    font-family:var(--titulo);
+
+    font-size:42px;
+
+    margin-bottom:18px;
+
+}
+
+
+footer p{
+
+    margin-bottom:12px;
+
+    color:var(--texto-claro);
+
+}
+
+
+footer a{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    color:var(--terracota);
+
+    font-weight:700;
+
+    text-decoration:none;
+
+    transition:.30s;
+
+}
+
+footer a:hover{
+
+    color:var(--texto);
+
+}
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .hero{
+
+        grid-template-columns:1fr;
+        text-align:center;
+        gap:50px;
+        min-height:auto;
+        padding-top:40px;
+
+    }
+
+    .texto{
+
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    .texto h1{
+
+        font-size:56px;
+
+    }
+
+    .texto p{
+
+        max-width:600px;
+        margin-bottom:35px;
+
+    }
+
+    .imagen{
+
+        order:-1;
+
+    }
+
+    .imagen img{
+
+        max-width:420px;
+
+    }
+
+    nav{
+
+        gap:22px;
+
+    }
+
+}
+
+@media (max-width:768px){
+
+    header{
+
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+
+    }
+
+    nav{
+
+        flex-wrap:wrap;
+        justify-content:center;
+
+    }
+
+    .texto h1{
+
+        font-size:42px;
+
+    }
+
+    h2{
+
+        font-size:40px;
+
+    }
+
+    .productos{
+
+        grid-template-columns:1fr;
+
+    }
+
+    section{
+
+        padding:70px 25px;
+
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo img{
+
+        width:140px;
+
+    }
+
+    .texto h1{
+
+        font-size:34px;
+
+    }
+
+    .texto p{
+
+        font-size:17px;
+
+    }
+
+    .boton{
+
+        width:100%;
+        text-align:center;
+
+    }
+
+}
+
+
+/* ==========================================
+   ANIMACIONES
+========================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+a,
+img,
+.productos div,
+.boton{
+
+    transition:.30s ease;
+
+}
+
+
+/* ==========================================
+   SELECCIÓN DE TEXTO
+========================================== */
+
+::selection{
+
+    background:var(--terracota);
+    color:white;
+
+}
+
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1ece6;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:var(--terracota);
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:var(--terracota-hover);
+
+}
+/* ---------------- GALERÍA ---------------- */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:50px;
+}
+
+.galeria img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    transition:.35s ease;
+    cursor:pointer;
+}
+
+.galeria img:hover{
+    transform:scale(1.04);
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+}
+/* ---------- NUESTRA HISTORIA ---------- */
+
+.historia{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+}
+
+.historia-texto{
+    flex:1.1;
+}
+
+.historia-imagen{
+    flex:0.9;
+}
+
+.historia-imagen img{
+    width:100%;
+    border-radius:20px;
+    display:block;
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+}
+
+/* Celular */
+
+@media (max-width: 900px){
+
+    .historia{
+        flex-direction:column;
+    }
+
+    .historia-imagen{
+        width:100%;
+    }
+
+}
